@@ -2,6 +2,8 @@ import { AuthForm } from "@/components/AuthForm";
 import { ThemeSelector } from "@/components/ThemeSelector";
 import { Music2 } from "lucide-react";
 
+export const dynamic = "force-dynamic";
+
 export default function LoginPage() {
   return (
     <div className="min-h-screen bg-gradient-to-br from-primary/20 via-base-200 to-secondary/20 flex flex-col">

@@ -53,7 +53,6 @@ function FormField({
 }
 
 export function ConcertForm() {
-  const supabase = createClient();
   const [form, setForm] = useState(emptyForm);
   const [loading, setLoading] = useState(false);
   const [success, setSuccess] = useState(false);
@@ -73,6 +72,8 @@ export function ConcertForm() {
     setLoading(true);
     setError(null);
     setSuccess(false);
+
+    const supabase = createClient();
 
     const {
       data: { user },

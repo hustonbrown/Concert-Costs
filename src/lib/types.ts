@@ -24,6 +24,14 @@ export type Concert = {
 
 export type ConcertInsert = Omit<Concert, "id" | "created_at">;
 
+export type BucketListArtist = {
+  id: string;
+  user_id: string;
+  artist_name: string;
+  notes: string | null;
+  created_at: string;
+};
+
 export const COST_FIELDS = [
   { key: "ticket_cost" as const, label: "Tickets" },
   { key: "ticket_fees" as const, label: "Ticket fees" },

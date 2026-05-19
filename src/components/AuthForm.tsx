@@ -28,7 +28,6 @@ function FormRow({
 
 export function AuthForm() {
   const router = useRouter();
-  const supabase = createClient();
   const [mode, setMode] = useState<Mode>("login");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
@@ -48,6 +47,8 @@ export function AuthForm() {
       setLoading(false);
       return;
     }
+
+    const supabase = createClient();
 
     if (mode === "signup") {
       const { error } = await supabase.auth.signUp({ email, password });

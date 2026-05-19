@@ -11,6 +11,7 @@ const NAV = [
   { href: "/app", label: "Dashboard", exact: true },
   { href: "/app/add", label: "Add Concert" },
   { href: "/app/concerts", label: "My Concerts" },
+  { href: "/app/bucket-list", label: "Bucket List" },
 ];
 
 export function AppShell({

@@ -3,6 +3,8 @@ import { Concert } from "@/lib/types";
 import { ConcertCard } from "@/components/ConcertCard";
 import { EmptyState } from "@/components/EmptyState";
 
+export const dynamic = "force-dynamic";
+
 export default async function MyConcertsPage() {
   const supabase = await createClient();
   const { data, error } = await supabase
